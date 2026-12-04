@@ -1,0 +1,102 @@
+{
+ "room": "hero/room.svg",
+ "intro": "character/intro.svg",
+ "inventory": "icons/inventory.svg",
+ "status": "stats/status.svg",
+ "farm": "stats/farm.svg",
+ "library": "room/library.svg",
+ "interests": "animations/interests.svg",
+ "footer": "animations/footer.svg",
+ "banner-intro": "animations/banner-intro.svg",
+ "banner-gear": "animations/banner-gear.svg",
+ "banner-quests": "animations/banner-quests.svg",
+ "banner-status": "animations/banner-status.svg",
+ "banner-farm": "animations/banner-farm.svg",
+ "banner-library": "animations/banner-library.svg",
+ "banner-lab": "animations/banner-lab.svg",
+ "banner-contact": "animations/banner-contact.svg",
+ "cartridges": [
+  [
+   "room/cartridge-1.svg",
+   {
+    "repo": "FYP",
+    "title": "GEN3D (FYP)",
+    "icon": "cube"
+   }
+  ],
+  [
+   "room/cartridge-2.svg",
+   {
+    "repo": "Real-Time-Assistant",
+    "title": "DocMind",
+    "icon": "doc"
+   }
+  ],
+  [
+   "room/cartridge-3.svg",
+   {
+    "repo": "AI-TUTOR",
+    "title": "AI Tutor",
+    "icon": "cap"
+   }
+  ],
+  [
+   "room/cartridge-4.svg",
+   {
+    "repo": "VISA-SCH",
+    "title": "VISA-SCH",
+    "icon": "shield"
+   }
+  ],
+  [
+   "room/cartridge-5.svg",
+   {
+    "repo": "YT-VEDIO-CHAT",
+    "title": "YT Video Chat",
+    "icon": "play"
+   }
+  ],
+  [
+   "room/cartridge-6.svg",
+   {
+    "repo": "Youtube-Vedio-Summarization-by-using-groq-gemini-ollama-",
+    "title": "YT Summarizer",
+    "icon": "notes"
+   }
+  ],
+  [
+   "room/cartridge-7.svg",
+   {
+    "repo": "Fast-Community-",
+    "title": "FAST Community",
+    "icon": "chat"
+   }
+  ],
+  [
+   "room/cartridge-8.svg",
+   {
+    "repo": "KHUBE",
+    "title": "KHUBE",
+    "icon": "bag"
+   }
+  ]
+ ],
+ "links": [
+  [
+   "icons/link-github.svg",
+   {
+    "label": "GitHub",
+    "url": "https://github.com/MubashirYaqoob",
+    "icon": "octo"
+   }
+  ],
+  [
+   "icons/link-portfolio.svg",
+   {
+    "label": "Portfolio",
+    "url": "https://github.com/MubashirYaqoob/Port-Folio",
+    "icon": "home"
+   }
+  ]
+ ]
+}

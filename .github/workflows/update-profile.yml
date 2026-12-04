@@ -1,0 +1,43 @@
+name: Update pixel studio
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours: fresh stats, day/night + weather in the window
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "profile.config.json", ".github/workflows/update-profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fetch GitHub + weather data
+        run: python scripts/fetch_github_data.py
+        env:
+          # Optional: add a PROFILE_TOKEN secret (classic PAT, read:user) to count private contributions too
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Render pixel art
+        run: python scripts/generate_assets.py
+      - name: Build README
+        run: python scripts/generate_readme.py
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets data README.md
+          git commit -m "chore: refresh pixel studio" || exit 0
+          git pull --rebase
+          git push
