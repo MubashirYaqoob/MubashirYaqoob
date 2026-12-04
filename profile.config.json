@@ -1,7 +1,11 @@
 {
   "username": "MubashirYaqoob",
   "name": "Mubashir Yaqoob",
-  "roles": ["AI Engineer", "Generative AI Developer", "Software Engineer"],
+  "roles": [
+    "AI Engineer",
+    "Generative AI Developer",
+    "Software Engineer"
+  ],
   "school": "FAST-NUCES",
   "intro": [
     "Hi! I'm Mubashir Yaqoob, a final-year CS student at FAST-NUCES.",
@@ -9,33 +13,120 @@
     "Right now I'm building GEN3D, my FYP: one image in, a textured 3D mesh out.",
     "Open to internships - let's build something!"
   ],
-  "interests": ["LLMs", "RAG", "AI Agents", "LangChain", "LangGraph", "Transformers", "Python", "Backend", "DSA"],
+  "interests": [
+    "LLMs",
+    "RAG",
+    "AI Agents",
+    "LangChain",
+    "LangGraph",
+    "Transformers",
+    "Python",
+    "Backend",
+    "DSA"
+  ],
   "inventory": [
-    {"name": "Python", "icon": "snake"},
-    {"name": "FastAPI", "icon": "bolt"},
-    {"name": "Next.js", "icon": "next"},
-    {"name": "TypeScript", "icon": "ts"},
-    {"name": "Supabase", "icon": "db"},
-    {"name": "Flutter", "icon": "flutter"},
-    {"name": "Gemini", "icon": "spark"},
-    {"name": "Ollama", "icon": "llama"}
+    {
+      "name": "Python",
+      "icon": "snake"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "bolt"
+    },
+    {
+      "name": "Next.js",
+      "icon": "next"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "ts"
+    },
+    {
+      "name": "Supabase",
+      "icon": "db"
+    },
+    {
+      "name": "Flutter",
+      "icon": "flutter"
+    },
+    {
+      "name": "Gemini",
+      "icon": "spark"
+    },
+    {
+      "name": "Ollama",
+      "icon": "llama"
+    }
   ],
   "featured": [
-    {"repo": "FYP", "title": "GEN3D (FYP)", "icon": "cube"},
-    {"repo": "Real-Time-Assistant", "title": "DocMind", "icon": "doc"},
-    {"repo": "AI-TUTOR", "title": "AI Tutor", "icon": "cap"},
-    {"repo": "VISA-SCH", "title": "VISA-SCH", "icon": "shield"},
-    {"repo": "YT-VEDIO-CHAT", "title": "YT Video Chat", "icon": "play"},
-    {"repo": "Youtube-Vedio-Summarization-by-using-groq-gemini-ollama-", "title": "YT Summarizer", "icon": "notes"},
-    {"repo": "Fast-Community-", "title": "FAST Community", "icon": "chat"},
-    {"repo": "KHUBE", "title": "KHUBE", "icon": "bag"}
+    {
+      "repo": "FYP",
+      "title": "GEN3D (FYP)",
+      "icon": "cube"
+    },
+    {
+      "repo": "Real-Time-Assistant",
+      "title": "DocMind",
+      "icon": "doc"
+    },
+    {
+      "repo": "AI-TUTOR",
+      "title": "AI Tutor",
+      "icon": "cap"
+    },
+    {
+      "repo": "VISA-SCH",
+      "title": "VISA-SCH",
+      "icon": "shield"
+    },
+    {
+      "repo": "YT-VEDIO-CHAT",
+      "title": "YT Video Chat",
+      "icon": "play"
+    },
+    {
+      "repo": "Youtube-Vedio-Summarization-by-using-groq-gemini-ollama-",
+      "title": "YT Summarizer",
+      "icon": "notes"
+    },
+    {
+      "repo": "Fast-Community-",
+      "title": "FAST Community",
+      "icon": "chat"
+    },
+    {
+      "repo": "KHUBE",
+      "title": "KHUBE",
+      "icon": "bag"
+    }
   ],
   "links": [
-    {"label": "GitHub", "url": "https://github.com/MubashirYaqoob", "icon": "octo"},
-    {"label": "Portfolio", "url": "https://github.com/MubashirYaqoob/Port-Folio", "icon": "home"},
-    {"label": "LinkedIn", "url": "", "icon": "in"},
-    {"label": "Email", "url": "", "icon": "mail"}
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MubashirYaqoob",
+      "icon": "octo"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://github.com/MubashirYaqoob/Port-Folio",
+      "icon": "home"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://pk.linkedin.com/in/mubashir-yaqoob-5b29bb294",
+      "icon": "in"
+    },
+    {
+      "label": "Email",
+      "url": "",
+      "icon": "mail"
+    }
   ],
   "timezone_offset_hours": 5,
-  "weather": {"enabled": true, "city": "Islamabad", "lat": 33.6844, "lon": 73.0479}
+  "weather": {
+    "enabled": true,
+    "city": "Islamabad",
+    "lat": 33.6844,
+    "lon": 73.0479
+  }
 }
