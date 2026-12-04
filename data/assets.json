@@ -97,6 +97,14 @@
     "url": "https://github.com/MubashirYaqoob/Port-Folio",
     "icon": "home"
    }
+  ],
+  [
+   "icons/link-linkedin.svg",
+   {
+    "label": "LinkedIn",
+    "url": "https://pk.linkedin.com/in/mubashir-yaqoob-5b29bb294",
+    "icon": "in"
+   }
   ]
  ]
 }

@@ -42,7 +42,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 8 followers, 59 contributions in the last year"/>
+  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 8 followers, 60 contributions in the last year"/>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 59 contributions in the last year"/>
+  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 60 contributions in the last year"/>
 </p>
 
 <p align="center">
@@ -80,6 +80,7 @@
 <p align="center">
   <a href="https://github.com/MubashirYaqoob"><img src="./assets/icons/link-github.svg" width="200" alt="GitHub"/></a>
   <a href="https://github.com/MubashirYaqoob/Port-Folio"><img src="./assets/icons/link-portfolio.svg" width="200" alt="Portfolio"/></a>
+  <a href="https://pk.linkedin.com/in/mubashir-yaqoob-5b29bb294"><img src="./assets/icons/link-linkedin.svg" width="200" alt="LinkedIn"/></a>
 </p>
 
 <p align="center">
