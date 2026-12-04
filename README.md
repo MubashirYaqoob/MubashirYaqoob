@@ -42,7 +42,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 8 followers, 158 contributions in the last year"/>
+  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 8 followers, 59 contributions in the last year"/>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 158 contributions in the last year"/>
+  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 59 contributions in the last year"/>
 </p>
 
 <p align="center">
