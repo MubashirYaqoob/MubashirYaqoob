@@ -1655,8 +1655,8 @@
  "weather": {
   "kind": "cloudy",
   "is_day": false,
-  "temp_c": 10.6,
+  "temp_c": 11.4,
   "city": "Islamabad"
  },
- "fetched_at": "2026-12-05T01:04+00:00"
+ "fetched_at": "2026-12-05T15:46+00:00"
 }
