@@ -42,7 +42,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 8 followers, 60 contributions in the last year"/>
+  <img src="./assets/stats/status.svg" width="100%" alt="11 public repos, 8 followers, 62 contributions in the last year"/>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 60 contributions in the last year"/>
+  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 62 contributions in the last year"/>
 </p>
 
 <p align="center">
@@ -58,7 +58,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/room/library.svg" width="100%" alt="Languages by bytes of code: TypeScript 38.0%, HTML 17.3%, Python 17.1%, Dart 12.7%, JavaScript 7.7%, CSS 3.9%"/>
+  <img src="./assets/room/library.svg" width="100%" alt="Languages by bytes of code: TypeScript 42.2%, HTML 16.1%, Python 15.9%, Dart 11.8%, JavaScript 7.2%, CSS 3.7%"/>
 </p>
 
 <p align="center">
