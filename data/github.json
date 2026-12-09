@@ -5,7 +5,7 @@
  "location": "Pakistan",
  "followers": 8,
  "following": 6,
- "public_repos": 11,
+ "public_repos": 10,
  "created_at": "2023-09-09T21:04:08Z",
  "repos": [
   {
@@ -79,16 +79,6 @@
    "pushed_at": "2026-12-04T13:47:00Z"
   },
   {
-   "name": "FYP",
-   "description": "GEN3D: single image to textured 3D mesh with a trained generator and learned mesh simplification (FYP)",
-   "url": "https://github.com/MubashirYaqoob/FYP",
-   "homepage": null,
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-04T13:46:36Z"
-  },
-  {
    "name": "Youtube-Vedio-Summarization-by-using-groq-gemini-ollama-",
    "description": "Turn YouTube videos into structured notes, timestamps and a RAG chat (Groq, Gemini or Ollama)",
    "url": "https://github.com/MubashirYaqoob/Youtube-Vedio-Summarization-by-using-groq-gemini-ollama-",
@@ -111,7 +101,7 @@
  ],
  "languages": {
   "HTML": 240919,
-  "Python": 237752,
+  "Python": 74263,
   "JavaScript": 107789,
   "CSS": 55162,
   "Kotlin": 139,
@@ -159,11 +149,6 @@
   },
   {
    "kind": "PUSH",
-   "repo": "FYP",
-   "date": "2026-12-04"
-  },
-  {
-   "kind": "PUSH",
    "repo": "AI-TUTOR",
    "date": "2026-12-01"
   },
@@ -171,30 +156,10 @@
    "kind": "NEW",
    "repo": "VISA-SCH",
    "date": "2026-11-30"
-  },
-  {
-   "kind": "PUSH",
-   "repo": "FYP",
-   "date": "2026-11-28"
-  },
-  {
-   "kind": "PUSH",
-   "repo": "FYP",
-   "date": "2026-11-27"
-  },
-  {
-   "kind": "PUSH",
-   "repo": "FYP",
-   "date": "2026-11-27"
-  },
-  {
-   "kind": "NEW",
-   "repo": "FYP",
-   "date": "2026-11-25"
   }
  ],
  "calendar": {
-  "total": 62,
+  "total": 53,
   "days": [
    [
     "2025-12-07",
@@ -1610,7 +1575,7 @@
    ],
    [
     "2026-11-25",
-    4
+    0
    ],
    [
     "2026-11-26",
@@ -1618,11 +1583,11 @@
    ],
    [
     "2026-11-27",
-    3
+    0
    ],
    [
     "2026-11-28",
-    2
+    0
    ],
    [
     "2026-11-29",
@@ -1663,14 +1628,18 @@
    [
     "2026-12-08",
     2
+   ],
+   [
+    "2026-12-09",
+    0
    ]
   ]
  },
  "weather": {
-  "kind": "clear",
-  "is_day": false,
-  "temp_c": 9.2,
+  "kind": "cloudy",
+  "is_day": true,
+  "temp_c": 14.2,
   "city": "Islamabad"
  },
- "fetched_at": "2026-12-08T18:44+00:00"
+ "fetched_at": "2026-12-09T11:40+00:00"
 }

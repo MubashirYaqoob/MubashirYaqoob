@@ -25,7 +25,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MubashirYaqoob/FYP"><img src="./assets/room/cartridge-1.svg" width="49%" alt="GEN3D (FYP): GEN3D: single image to textured 3D mesh with a trained generator and learned mesh simplification (FYP)"/></a>
   <a href="https://github.com/MubashirYaqoob/Real-Time-Assistant"><img src="./assets/room/cartridge-2.svg" width="49%" alt="DocMind: DocMind: chat with any PDF using RAG, with page citations and memory"/></a>
   <a href="https://github.com/MubashirYaqoob/AI-TUTOR"><img src="./assets/room/cartridge-3.svg" width="49%" alt="AI Tutor: AI tutor matching and booking marketplace for Islamabad, Rawalpindi and Peshawar"/></a>
   <a href="https://github.com/MubashirYaqoob/VISA-SCH"><img src="./assets/room/cartridge-4.svg" width="49%" alt="VISA-SCH: Gemini-powered fraud checker for overseas job documents, with Roman-Urdu verdicts"/></a>
@@ -42,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/status.svg" width="100%" alt="11 public repos, 8 followers, 62 contributions in the last year"/>
+  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 8 followers, 53 contributions in the last year"/>
 </p>
 
 <p align="center">
@@ -50,7 +49,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 62 contributions in the last year"/>
+  <img src="./assets/stats/farm.svg" width="100%" alt="Contribution farm: 53 contributions in the last year"/>
 </p>
 
 <p align="center">
@@ -58,7 +57,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/room/library.svg" width="100%" alt="Languages by bytes of code: TypeScript 42.2%, HTML 16.1%, Python 15.9%, Dart 11.8%, JavaScript 7.2%, CSS 3.7%"/>
+  <img src="./assets/room/library.svg" width="100%" alt="Languages by bytes of code: TypeScript 47.3%, HTML 18.1%, Dart 13.3%, JavaScript 8.1%, Python 5.6%, CSS 4.1%"/>
 </p>
 
 <p align="center">

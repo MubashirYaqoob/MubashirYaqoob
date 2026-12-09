@@ -17,14 +17,6 @@
  "banner-contact": "animations/banner-contact.svg",
  "cartridges": [
   [
-   "room/cartridge-1.svg",
-   {
-    "repo": "FYP",
-    "title": "GEN3D (FYP)",
-    "icon": "cube"
-   }
-  ],
-  [
    "room/cartridge-2.svg",
    {
     "repo": "Real-Time-Assistant",
