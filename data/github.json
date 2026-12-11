@@ -1641,14 +1641,18 @@
    [
     "2026-12-10",
     0
+   ],
+   [
+    "2026-12-11",
+    0
    ]
   ]
  },
  "weather": {
-  "kind": "cloudy",
+  "kind": "clear",
   "is_day": false,
-  "temp_c": 10.3,
+  "temp_c": 10.6,
   "city": "Islamabad"
  },
- "fetched_at": "2026-12-10T23:03+00:00"
+ "fetched_at": "2026-12-11T15:22+00:00"
 }
