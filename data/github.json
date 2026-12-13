@@ -3,7 +3,7 @@
  "login": "MubashirYaqoob",
  "bio": "Final-year CS @ FAST-NUCES \u00b7 Building AI apps with Python, FastAPI and Next.js \u00b7 Open to internships",
  "location": "Pakistan",
- "followers": 8,
+ "followers": 7,
  "following": 6,
  "public_repos": 10,
  "created_at": "2023-09-09T21:04:08Z",
@@ -1630,9 +1630,9 @@
  },
  "weather": {
   "kind": "clear",
-  "is_day": true,
-  "temp_c": 11.7,
+  "is_day": false,
+  "temp_c": 6.4,
   "city": "Islamabad"
  },
- "fetched_at": "2026-12-13T04:39+00:00"
+ "fetched_at": "2026-12-13T21:55+00:00"
 }
