@@ -1655,8 +1655,8 @@
  "weather": {
   "kind": "clear",
   "is_day": false,
-  "temp_c": 11.4,
+  "temp_c": 9.7,
   "city": "Islamabad"
  },
- "fetched_at": "2026-12-19T12:28+00:00"
+ "fetched_at": "2026-12-19T21:27+00:00"
 }
