@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 7 followers, 53 contributions in the last year"/>
+  <img src="./assets/stats/status.svg" width="100%" alt="10 public repos, 6 followers, 53 contributions in the last year"/>
 </p>
 
 <p align="center">
