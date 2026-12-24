@@ -1645,10 +1645,10 @@
   ]
  },
  "weather": {
-  "kind": "cloudy",
-  "is_day": true,
-  "temp_c": 16.1,
+  "kind": "clear",
+  "is_day": false,
+  "temp_c": 9.6,
   "city": "Islamabad"
  },
- "fetched_at": "2026-12-24T06:21+00:00"
+ "fetched_at": "2026-12-24T18:54+00:00"
 }
