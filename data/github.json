@@ -1629,10 +1629,10 @@
   ]
  },
  "weather": {
-  "kind": "rain",
-  "is_day": true,
-  "temp_c": 11.5,
+  "kind": "clear",
+  "is_day": false,
+  "temp_c": 8.3,
   "city": "Islamabad"
  },
- "fetched_at": "2026-12-27T05:58+00:00"
+ "fetched_at": "2026-12-27T13:35+00:00"
 }
